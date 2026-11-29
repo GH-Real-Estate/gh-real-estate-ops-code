@@ -1,8 +1,8 @@
 # Accounting authority discovery candidate
 
 - Status: **degraded**
-- Generated: 2026-11-22T18:33:01+00:00
-- Candidate SHA-256: `7a75af71a84ecbfe5b3cd2537deac6efda7ed5495a8c23c23181bb3a5ec3cdae`
+- Generated: 2026-11-29T19:21:22+00:00
+- Candidate SHA-256: `bbac30b05d972a0cb66016277c4d873c4de121466938617e916bf8f65bd8f63e`
 - Sources: 4 healthy / 9 configured
 - Discovered items: 220
 - New: 220
@@ -76,6 +76,12 @@
 - Item: `accounting-irs-internal-revenue-bulletins-422387cdd0620eee`
 - Source: `irs-internal-revenue-bulletins`
 - Official URL: https://www.irs.gov/pub/irs-irbs/irb26-29.pdf
+
+### NEW: Internal Revenue Bulletin 2026-49
+
+- Item: `accounting-irs-internal-revenue-bulletins-4489c62f8b38a1e8`
+- Source: `irs-internal-revenue-bulletins`
+- Official URL: https://www.irs.gov/pub/irs-irbs/irb26-49.pdf
 
 ### NEW: Internal Revenue Bulletin 2026-32
 
@@ -172,12 +178,6 @@
 - Item: `accounting-irs-internal-revenue-bulletins-f9bebe4fb36b6c01`
 - Source: `irs-internal-revenue-bulletins`
 - Official URL: https://www.irs.gov/pub/irs-irbs/irb26-35.pdf
-
-### NEW: Internal Revenue Bulletin 2026-25
-
-- Item: `accounting-irs-internal-revenue-bulletins-fc708854a0b80179`
-- Source: `irs-internal-revenue-bulletins`
-- Official URL: https://www.irs.gov/pub/irs-irbs/irb26-25.pdf
 
 ### NEW: Notice 26-01 Sales Tax Exemption for Certain Disabled Veterans
 
