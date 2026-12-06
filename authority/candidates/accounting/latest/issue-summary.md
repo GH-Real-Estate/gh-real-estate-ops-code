@@ -1,11 +1,11 @@
 # Accounting authority discovery candidate
 
 - Status: **degraded**
-- Generated: 2026-11-29T19:21:22+00:00
-- Candidate SHA-256: `bbac30b05d972a0cb66016277c4d873c4de121466938617e916bf8f65bd8f63e`
+- Generated: 2026-12-06T19:20:40+00:00
+- Candidate SHA-256: `d0b9824c37b40ddd210e069e8c2977a6c56f8027e32b07318b16c4cf8d542940`
 - Sources: 4 healthy / 9 configured
-- Discovered items: 220
-- New: 220
+- Discovered items: 219
+- New: 219
 - Modified: 0
 - Missing from successful source responses: 0
 - Source errors: 5
@@ -22,7 +22,7 @@
 - `fasb-current-projects` — **error** — fetch failed after 1 attempt(s): HTTP 403: Forbidden
 - `fasb-taxonomy-resources` — **error** — fetch failed after 1 attempt(s): HTTP 403: Forbidden
 - `irs-internal-revenue-bulletins` — **healthy** — 25 item(s)
-- `treasury-accounting-and-tax-releases` — **healthy** — 1 item(s)
+- `treasury-accounting-and-tax-releases` — **healthy** — 0 item(s)
 - `kansas-revenue-current-tax-notices` — **healthy** — 11 item(s)
 - `kansas-revenue-prior-tax-notices` — **healthy** — 183 item(s)
 - `kansas-revenue-policy-library` — **error** — source returned 0 item(s); minimum_items is 5
@@ -95,12 +95,6 @@
 - Source: `irs-internal-revenue-bulletins`
 - Official URL: https://www.irs.gov/pub/irs-irbs/irb26-39.pdf
 
-### NEW: Internal Revenue Bulletin 2026-26
-
-- Item: `accounting-irs-internal-revenue-bulletins-735bbbb2fcf6db02`
-- Source: `irs-internal-revenue-bulletins`
-- Official URL: https://www.irs.gov/pub/irs-irbs/irb26-26.pdf
-
 ### NEW: Internal Revenue Bulletin 2026-34
 
 - Item: `accounting-irs-internal-revenue-bulletins-7f60b9a08c8cdc34`
@@ -149,7 +143,13 @@
 - Source: `irs-internal-revenue-bulletins`
 - Official URL: https://www.irs.gov/pub/irs-irbs/irb26-36.pdf
 
-> 200 additional changes are available in the JSON candidate.
+### NEW: Internal Revenue Bulletin 2026-31
+
+- Item: `accounting-irs-internal-revenue-bulletins-bfe316a175535df8`
+- Source: `irs-internal-revenue-bulletins`
+- Official URL: https://www.irs.gov/pub/irs-irbs/irb26-31.pdf
+
+> 199 additional changes are available in the JSON candidate.
 
 ## Potential repository impacts
 

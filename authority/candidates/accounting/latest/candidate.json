@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "domain": "accounting",
-  "generated_at": "2026-11-29T19:21:22+00:00",
-  "run_id": "46300411490-1",
+  "generated_at": "2026-12-06T19:20:40+00:00",
+  "run_id": "47690837234-1",
   "status": "degraded",
   "notice": "Automated discovery evidence only. Official sources and qualified review control; this candidate is not approved law, GAAP, or compliance advice.",
   "approved_baseline": {
@@ -13,8 +13,8 @@
   "counts": {
     "sources": 9,
     "healthy_sources": 4,
-    "items": 220,
-    "new": 220,
+    "items": 219,
+    "new": 219,
     "modified": 0,
     "missing_items": 0,
     "source_errors": 5,
@@ -27,7 +27,7 @@
       "critical": true,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.fasb.org/standards/accounting-standard-updates",
-      "retrieved_at": "2026-11-29T19:21:22+00:00",
+      "retrieved_at": "2026-12-06T19:20:40+00:00",
       "missing_detection": "complete-index",
       "status": "error",
       "error": "fetch failed after 1 attempt(s): HTTP 403: Forbidden",
@@ -39,7 +39,7 @@
       "critical": true,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.fasb.org/standards/accounting-standard-updated-effective-date",
-      "retrieved_at": "2026-11-29T19:21:22+00:00",
+      "retrieved_at": "2026-12-06T19:20:40+00:00",
       "missing_detection": "complete-index",
       "status": "error",
       "error": "fetch failed after 1 attempt(s): HTTP 403: Forbidden",
@@ -51,7 +51,7 @@
       "critical": false,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.fasb.org/projects/current-projects",
-      "retrieved_at": "2026-11-29T19:21:22+00:00",
+      "retrieved_at": "2026-12-06T19:20:40+00:00",
       "missing_detection": "complete-index",
       "status": "error",
       "error": "fetch failed after 1 attempt(s): HTTP 403: Forbidden",
@@ -63,7 +63,7 @@
       "critical": false,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.fasb.org/projects/fasb-taxonomies",
-      "retrieved_at": "2026-11-29T19:21:22+00:00",
+      "retrieved_at": "2026-12-06T19:20:40+00:00",
       "missing_detection": "complete-index",
       "status": "error",
       "error": "fetch failed after 1 attempt(s): HTTP 403: Forbidden",
@@ -75,12 +75,12 @@
       "critical": true,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.irs.gov/internal-revenue-bulletins?find=&items_per_page=25&order=posted_date&sort=desc",
-      "retrieved_at": "2026-11-29T19:21:22+00:00",
+      "retrieved_at": "2026-12-06T19:20:40+00:00",
       "missing_detection": "rolling-window",
       "status": "healthy",
       "final_url": "https://www.irs.gov/internal-revenue-bulletins?find=&items_per_page=25&order=posted_date&sort=desc",
       "content_type": "text/html",
-      "payload_sha256": "32c5116ad3294f81be357d247a20218762e5b315d2442bbde72b4bf27d2a726e",
+      "payload_sha256": "c7f291b05a6f7f3b42c87a9fbf62a01bcaf76cc63208e62a845eda420baeb3a7",
       "attempts": 1,
       "item_count": 25,
       "observed_item_ids": [
@@ -95,7 +95,6 @@
         "accounting-irs-internal-revenue-bulletins-4489c62f8b38a1e8",
         "accounting-irs-internal-revenue-bulletins-502812683fc2dbb8",
         "accounting-irs-internal-revenue-bulletins-6b867919929a89cf",
-        "accounting-irs-internal-revenue-bulletins-735bbbb2fcf6db02",
         "accounting-irs-internal-revenue-bulletins-7f60b9a08c8cdc34",
         "accounting-irs-internal-revenue-bulletins-9aa61bc0ab552fc6",
         "accounting-irs-internal-revenue-bulletins-a2d6b34a0603d774",
@@ -108,6 +107,7 @@
         "accounting-irs-internal-revenue-bulletins-da1e14e25c333978",
         "accounting-irs-internal-revenue-bulletins-e9648c4116574d13",
         "accounting-irs-internal-revenue-bulletins-f0dc84a56aea70ff",
+        "accounting-irs-internal-revenue-bulletins-f60a0034803f3939",
         "accounting-irs-internal-revenue-bulletins-f9bebe4fb36b6c01"
       ]
     },
@@ -116,24 +116,22 @@
       "critical": false,
       "storage_policy": "metadata-only",
       "discovery_url": "https://home.treasury.gov/news/press-releases",
-      "retrieved_at": "2026-11-29T19:21:22+00:00",
+      "retrieved_at": "2026-12-06T19:20:40+00:00",
       "missing_detection": "rolling-window",
       "status": "healthy",
       "final_url": "https://home.treasury.gov/news/press-releases",
       "content_type": "text/html",
-      "payload_sha256": "7087770cf2756de8a2d878915d8978949c92824556dff38b8b77cc4cf623d2fd",
+      "payload_sha256": "dc502424d0baf8f70733c30efc0d58e5b34b1cf816e8d733701d6f1de2bdd764",
       "attempts": 1,
-      "item_count": 1,
-      "observed_item_ids": [
-        "accounting-treasury-accounting-and-tax-releases-ecbc28956e4c3f89"
-      ]
+      "item_count": 0,
+      "observed_item_ids": []
     },
     {
       "source_id": "kansas-revenue-current-tax-notices",
       "critical": true,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.ksrevenue.gov/prnewtaxnotices.html",
-      "retrieved_at": "2026-11-29T19:21:22+00:00",
+      "retrieved_at": "2026-12-06T19:20:40+00:00",
       "missing_detection": "complete-index",
       "status": "healthy",
       "final_url": "https://www.ksrevenue.gov/prnewtaxnotices.html",
@@ -160,7 +158,7 @@
       "critical": false,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.ksrevenue.gov/prpriortaxnotices.html",
-      "retrieved_at": "2026-11-29T19:21:22+00:00",
+      "retrieved_at": "2026-12-06T19:20:40+00:00",
       "missing_detection": "complete-index",
       "status": "healthy",
       "final_url": "https://www.ksrevenue.gov/prpriortaxnotices.html",
@@ -359,7 +357,7 @@
       "critical": false,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.ksrevenue.gov/prpil.html",
-      "retrieved_at": "2026-11-29T19:21:22+00:00",
+      "retrieved_at": "2026-12-06T19:20:40+00:00",
       "missing_detection": "complete-index",
       "status": "error",
       "error": "source returned 0 item(s); minimum_items is 5",
@@ -641,31 +639,6 @@
           "bulletin_number": "2026-39"
         },
         "fingerprint": "c7417698c5e09a2e4ee05b8524ebbb33a935f4bc6a9e79b3ed1ce971b6cfc1e3"
-      }
-    },
-    {
-      "change_type": "new",
-      "item_id": "accounting-irs-internal-revenue-bulletins-735bbbb2fcf6db02",
-      "source_id": "irs-internal-revenue-bulletins",
-      "before": null,
-      "after": {
-        "item_id": "accounting-irs-internal-revenue-bulletins-735bbbb2fcf6db02",
-        "source_id": "irs-internal-revenue-bulletins",
-        "external_id": "IRS-IRB-2026-26",
-        "title": "Internal Revenue Bulletin 2026-26",
-        "official_url": "https://www.irs.gov/pub/irs-irbs/irb26-26.pdf",
-        "publisher": "Internal Revenue Service",
-        "jurisdiction": "United States",
-        "authority_type": "federal-tax-administrative-guidance",
-        "storage_policy": "metadata-only",
-        "published_at": "2026-06-18",
-        "effective_at": null,
-        "status": "discovered",
-        "metadata": {
-          "document_type": "internal-revenue-bulletin",
-          "bulletin_number": "2026-26"
-        },
-        "fingerprint": "fefdb5984e1972443db961bb42c616a693edd9c960f43fdedf32652c6cbca1cb"
       }
     },
     {
@@ -966,6 +939,31 @@
           "bulletin_number": "2026-40"
         },
         "fingerprint": "18e42bd0422e1354d8dfff0deacfee4e8ee4c3e790dfa113438c8db0f472a6c5"
+      }
+    },
+    {
+      "change_type": "new",
+      "item_id": "accounting-irs-internal-revenue-bulletins-f60a0034803f3939",
+      "source_id": "irs-internal-revenue-bulletins",
+      "before": null,
+      "after": {
+        "item_id": "accounting-irs-internal-revenue-bulletins-f60a0034803f3939",
+        "source_id": "irs-internal-revenue-bulletins",
+        "external_id": "IRS-IRB-2026-50",
+        "title": "Internal Revenue Bulletin 2026-50",
+        "official_url": "https://www.irs.gov/pub/irs-irbs/irb26-50.pdf",
+        "publisher": "Internal Revenue Service",
+        "jurisdiction": "United States",
+        "authority_type": "federal-tax-administrative-guidance",
+        "storage_policy": "metadata-only",
+        "published_at": "2026-12-04",
+        "effective_at": null,
+        "status": "discovered",
+        "metadata": {
+          "document_type": "internal-revenue-bulletin",
+          "bulletin_number": "2026-50"
+        },
+        "fingerprint": "01ec50730e42878e63d9dcf06bfc6ad89a39a687ac8d2b6a852136370b32fbdd"
       }
     },
     {
@@ -6036,30 +6034,6 @@
         },
         "fingerprint": "57b359662429a91c1cf3d4e591e82a6fca1b247e0f4318c9efde9d9ee9512ea3"
       }
-    },
-    {
-      "change_type": "new",
-      "item_id": "accounting-treasury-accounting-and-tax-releases-ecbc28956e4c3f89",
-      "source_id": "treasury-accounting-and-tax-releases",
-      "before": null,
-      "after": {
-        "item_id": "accounting-treasury-accounting-and-tax-releases-ecbc28956e4c3f89",
-        "source_id": "treasury-accounting-and-tax-releases",
-        "external_id": "TREASURY-RELEASE-0ffb1c98af92d0cd93f5",
-        "title": "Treasury, IRS Issue Final Rules to Help Hardworking Americans Build a Financially Secure Retirement",
-        "official_url": "https://home.treasury.gov/news/press-releases/sb0690/",
-        "publisher": "United States Department of the Treasury",
-        "jurisdiction": "United States",
-        "authority_type": "federal-tax-and-financial-announcement",
-        "storage_policy": "metadata-only",
-        "published_at": null,
-        "effective_at": null,
-        "status": "discovered",
-        "metadata": {
-          "document_type": "treasury-press-release"
-        },
-        "fingerprint": "9ca1a2d3cf8e049299e192fa0c32ee64efc9170d36fb0f85769ee2b7d060f57d"
-      }
     }
   ],
   "potential_impacts": [
@@ -6656,25 +6630,6 @@
       "fingerprint": "c7417698c5e09a2e4ee05b8524ebbb33a935f4bc6a9e79b3ed1ce971b6cfc1e3"
     },
     {
-      "item_id": "accounting-irs-internal-revenue-bulletins-735bbbb2fcf6db02",
-      "source_id": "irs-internal-revenue-bulletins",
-      "external_id": "IRS-IRB-2026-26",
-      "title": "Internal Revenue Bulletin 2026-26",
-      "official_url": "https://www.irs.gov/pub/irs-irbs/irb26-26.pdf",
-      "publisher": "Internal Revenue Service",
-      "jurisdiction": "United States",
-      "authority_type": "federal-tax-administrative-guidance",
-      "storage_policy": "metadata-only",
-      "published_at": "2026-06-18",
-      "effective_at": null,
-      "status": "discovered",
-      "metadata": {
-        "document_type": "internal-revenue-bulletin",
-        "bulletin_number": "2026-26"
-      },
-      "fingerprint": "fefdb5984e1972443db961bb42c616a693edd9c960f43fdedf32652c6cbca1cb"
-    },
-    {
       "item_id": "accounting-irs-internal-revenue-bulletins-7f60b9a08c8cdc34",
       "source_id": "irs-internal-revenue-bulletins",
       "external_id": "IRS-IRB-2026-34",
@@ -6901,6 +6856,25 @@
         "bulletin_number": "2026-40"
       },
       "fingerprint": "18e42bd0422e1354d8dfff0deacfee4e8ee4c3e790dfa113438c8db0f472a6c5"
+    },
+    {
+      "item_id": "accounting-irs-internal-revenue-bulletins-f60a0034803f3939",
+      "source_id": "irs-internal-revenue-bulletins",
+      "external_id": "IRS-IRB-2026-50",
+      "title": "Internal Revenue Bulletin 2026-50",
+      "official_url": "https://www.irs.gov/pub/irs-irbs/irb26-50.pdf",
+      "publisher": "Internal Revenue Service",
+      "jurisdiction": "United States",
+      "authority_type": "federal-tax-administrative-guidance",
+      "storage_policy": "metadata-only",
+      "published_at": "2026-12-04",
+      "effective_at": null,
+      "status": "discovered",
+      "metadata": {
+        "document_type": "internal-revenue-bulletin",
+        "bulletin_number": "2026-50"
+      },
+      "fingerprint": "01ec50730e42878e63d9dcf06bfc6ad89a39a687ac8d2b6a852136370b32fbdd"
     },
     {
       "item_id": "accounting-irs-internal-revenue-bulletins-f9bebe4fb36b6c01",
@@ -10800,25 +10774,7 @@
         "publisher_status": "published"
       },
       "fingerprint": "57b359662429a91c1cf3d4e591e82a6fca1b247e0f4318c9efde9d9ee9512ea3"
-    },
-    {
-      "item_id": "accounting-treasury-accounting-and-tax-releases-ecbc28956e4c3f89",
-      "source_id": "treasury-accounting-and-tax-releases",
-      "external_id": "TREASURY-RELEASE-0ffb1c98af92d0cd93f5",
-      "title": "Treasury, IRS Issue Final Rules to Help Hardworking Americans Build a Financially Secure Retirement",
-      "official_url": "https://home.treasury.gov/news/press-releases/sb0690/",
-      "publisher": "United States Department of the Treasury",
-      "jurisdiction": "United States",
-      "authority_type": "federal-tax-and-financial-announcement",
-      "storage_policy": "metadata-only",
-      "published_at": null,
-      "effective_at": null,
-      "status": "discovered",
-      "metadata": {
-        "document_type": "treasury-press-release"
-      },
-      "fingerprint": "9ca1a2d3cf8e049299e192fa0c32ee64efc9170d36fb0f85769ee2b7d060f57d"
     }
   ],
-  "candidate_sha256": "bbac30b05d972a0cb66016277c4d873c4de121466938617e916bf8f65bd8f63e"
+  "candidate_sha256": "d0b9824c37b40ddd210e069e8c2977a6c56f8027e32b07318b16c4cf8d542940"
 }
