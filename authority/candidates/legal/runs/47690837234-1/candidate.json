@@ -1,0 +1,38 @@
+{
+  "approved_baseline": {
+    "missing": true,
+    "path": "authority/snapshots/legal.json",
+    "sha256": null
+  },
+  "candidate_sha256": "151e5c4515d3331733734b6a9afc0cd012ae27cc7e390e982b1101542b7dd82f",
+  "changes": [],
+  "counts": {
+    "configuration_required": 0,
+    "healthy_sources": 0,
+    "items": 0,
+    "missing_items": 0,
+    "modified": 0,
+    "new": 0,
+    "potential_impacts": 0,
+    "source_errors": 1,
+    "sources": 0
+  },
+  "domain": "legal",
+  "generated_at": "2026-12-06T19:21:02.753361+00:00",
+  "items": [],
+  "notice": "The discovery runner failed before producing a complete candidate. Official sources and qualified review control.",
+  "potential_impacts": [],
+  "run_id": "47690837234-1",
+  "schema_version": "1.0",
+  "source_results": [
+    {
+      "critical": true,
+      "error": "Discovery failed before a candidate was produced.",
+      "item_count": 0,
+      "observed_item_ids": [],
+      "source_id": "workflow-execution",
+      "status": "error"
+    }
+  ],
+  "status": "degraded"
+}
