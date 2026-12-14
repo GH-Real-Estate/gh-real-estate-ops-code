@@ -1,8 +1,8 @@
 # Accounting authority discovery candidate
 
 - Status: **degraded**
-- Generated: 2026-12-06T19:20:40+00:00
-- Candidate SHA-256: `d0b9824c37b40ddd210e069e8c2977a6c56f8027e32b07318b16c4cf8d542940`
+- Generated: 2026-12-14T02:30:28+00:00
+- Candidate SHA-256: `bc29121e8e437410a0a7157d182f6e85cc815a3c950ace97d585cb37fea718f9`
 - Sources: 4 healthy / 9 configured
 - Discovered items: 219
 - New: 219
@@ -46,12 +46,6 @@
 - Item: `accounting-irs-internal-revenue-bulletins-205e4b8a8e9c0024`
 - Source: `irs-internal-revenue-bulletins`
 - Official URL: https://www.irs.gov/pub/irs-irbs/irb26-33.pdf
-
-### NEW: Internal Revenue Bulletin 2026-27
-
-- Item: `accounting-irs-internal-revenue-bulletins-2b3b91938bf313ac`
-- Source: `irs-internal-revenue-bulletins`
-- Official URL: https://www.irs.gov/pub/irs-irbs/irb26-27.pdf
 
 ### NEW: Internal Revenue Bulletin 2026-30
 
@@ -100,6 +94,12 @@
 - Item: `accounting-irs-internal-revenue-bulletins-7f60b9a08c8cdc34`
 - Source: `irs-internal-revenue-bulletins`
 - Official URL: https://www.irs.gov/pub/irs-irbs/irb26-34.pdf
+
+### NEW: Internal Revenue Bulletin 2026-51
+
+- Item: `accounting-irs-internal-revenue-bulletins-82a1404b9c25f6d4`
+- Source: `irs-internal-revenue-bulletins`
+- Official URL: https://www.irs.gov/pub/irs-irbs/irb26-51.pdf
 
 ### NEW: Internal Revenue Bulletin 2026-41
 

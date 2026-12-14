@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "domain": "accounting",
-  "generated_at": "2026-12-06T19:20:40+00:00",
-  "run_id": "47690837234-1",
+  "generated_at": "2026-12-14T02:30:28+00:00",
+  "run_id": "49198868803-1",
   "status": "degraded",
   "notice": "Automated discovery evidence only. Official sources and qualified review control; this candidate is not approved law, GAAP, or compliance advice.",
   "approved_baseline": {
@@ -27,7 +27,7 @@
       "critical": true,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.fasb.org/standards/accounting-standard-updates",
-      "retrieved_at": "2026-12-06T19:20:40+00:00",
+      "retrieved_at": "2026-12-14T02:30:28+00:00",
       "missing_detection": "complete-index",
       "status": "error",
       "error": "fetch failed after 1 attempt(s): HTTP 403: Forbidden",
@@ -39,7 +39,7 @@
       "critical": true,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.fasb.org/standards/accounting-standard-updated-effective-date",
-      "retrieved_at": "2026-12-06T19:20:40+00:00",
+      "retrieved_at": "2026-12-14T02:30:28+00:00",
       "missing_detection": "complete-index",
       "status": "error",
       "error": "fetch failed after 1 attempt(s): HTTP 403: Forbidden",
@@ -51,7 +51,7 @@
       "critical": false,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.fasb.org/projects/current-projects",
-      "retrieved_at": "2026-12-06T19:20:40+00:00",
+      "retrieved_at": "2026-12-14T02:30:28+00:00",
       "missing_detection": "complete-index",
       "status": "error",
       "error": "fetch failed after 1 attempt(s): HTTP 403: Forbidden",
@@ -63,7 +63,7 @@
       "critical": false,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.fasb.org/projects/fasb-taxonomies",
-      "retrieved_at": "2026-12-06T19:20:40+00:00",
+      "retrieved_at": "2026-12-14T02:30:28+00:00",
       "missing_detection": "complete-index",
       "status": "error",
       "error": "fetch failed after 1 attempt(s): HTTP 403: Forbidden",
@@ -75,19 +75,18 @@
       "critical": true,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.irs.gov/internal-revenue-bulletins?find=&items_per_page=25&order=posted_date&sort=desc",
-      "retrieved_at": "2026-12-06T19:20:40+00:00",
+      "retrieved_at": "2026-12-14T02:30:28+00:00",
       "missing_detection": "rolling-window",
       "status": "healthy",
       "final_url": "https://www.irs.gov/internal-revenue-bulletins?find=&items_per_page=25&order=posted_date&sort=desc",
       "content_type": "text/html",
-      "payload_sha256": "c7f291b05a6f7f3b42c87a9fbf62a01bcaf76cc63208e62a845eda420baeb3a7",
+      "payload_sha256": "b0a6884e224ff8bf7f62dbcbf9102e4d8e72dd21b0e2545c686396bc8ff7b52f",
       "attempts": 1,
       "item_count": 25,
       "observed_item_ids": [
         "accounting-irs-internal-revenue-bulletins-116c9a3ae720dc20",
         "accounting-irs-internal-revenue-bulletins-138a8f2173ee622a",
         "accounting-irs-internal-revenue-bulletins-205e4b8a8e9c0024",
-        "accounting-irs-internal-revenue-bulletins-2b3b91938bf313ac",
         "accounting-irs-internal-revenue-bulletins-2f637ea7b079d108",
         "accounting-irs-internal-revenue-bulletins-32d0e209dd1f0333",
         "accounting-irs-internal-revenue-bulletins-3bdba1511d9a4e2c",
@@ -96,6 +95,7 @@
         "accounting-irs-internal-revenue-bulletins-502812683fc2dbb8",
         "accounting-irs-internal-revenue-bulletins-6b867919929a89cf",
         "accounting-irs-internal-revenue-bulletins-7f60b9a08c8cdc34",
+        "accounting-irs-internal-revenue-bulletins-82a1404b9c25f6d4",
         "accounting-irs-internal-revenue-bulletins-9aa61bc0ab552fc6",
         "accounting-irs-internal-revenue-bulletins-a2d6b34a0603d774",
         "accounting-irs-internal-revenue-bulletins-a3133575ec44274b",
@@ -116,12 +116,12 @@
       "critical": false,
       "storage_policy": "metadata-only",
       "discovery_url": "https://home.treasury.gov/news/press-releases",
-      "retrieved_at": "2026-12-06T19:20:40+00:00",
+      "retrieved_at": "2026-12-14T02:30:28+00:00",
       "missing_detection": "rolling-window",
       "status": "healthy",
       "final_url": "https://home.treasury.gov/news/press-releases",
       "content_type": "text/html",
-      "payload_sha256": "dc502424d0baf8f70733c30efc0d58e5b34b1cf816e8d733701d6f1de2bdd764",
+      "payload_sha256": "c79e18bc4cc72d8ee9fcfbacd03cc0161bbdf050737212353585123607daae45",
       "attempts": 1,
       "item_count": 0,
       "observed_item_ids": []
@@ -131,7 +131,7 @@
       "critical": true,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.ksrevenue.gov/prnewtaxnotices.html",
-      "retrieved_at": "2026-12-06T19:20:40+00:00",
+      "retrieved_at": "2026-12-14T02:30:28+00:00",
       "missing_detection": "complete-index",
       "status": "healthy",
       "final_url": "https://www.ksrevenue.gov/prnewtaxnotices.html",
@@ -158,7 +158,7 @@
       "critical": false,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.ksrevenue.gov/prpriortaxnotices.html",
-      "retrieved_at": "2026-12-06T19:20:40+00:00",
+      "retrieved_at": "2026-12-14T02:30:28+00:00",
       "missing_detection": "complete-index",
       "status": "healthy",
       "final_url": "https://www.ksrevenue.gov/prpriortaxnotices.html",
@@ -357,7 +357,7 @@
       "critical": false,
       "storage_policy": "metadata-only",
       "discovery_url": "https://www.ksrevenue.gov/prpil.html",
-      "retrieved_at": "2026-12-06T19:20:40+00:00",
+      "retrieved_at": "2026-12-14T02:30:28+00:00",
       "missing_detection": "complete-index",
       "status": "error",
       "error": "source returned 0 item(s); minimum_items is 5",
@@ -439,31 +439,6 @@
           "bulletin_number": "2026-33"
         },
         "fingerprint": "40891615fa9a82db412903f8ae7e3df4fe1d3b7210337d80f016a79c392b2457"
-      }
-    },
-    {
-      "change_type": "new",
-      "item_id": "accounting-irs-internal-revenue-bulletins-2b3b91938bf313ac",
-      "source_id": "irs-internal-revenue-bulletins",
-      "before": null,
-      "after": {
-        "item_id": "accounting-irs-internal-revenue-bulletins-2b3b91938bf313ac",
-        "source_id": "irs-internal-revenue-bulletins",
-        "external_id": "IRS-IRB-2026-27",
-        "title": "Internal Revenue Bulletin 2026-27",
-        "official_url": "https://www.irs.gov/pub/irs-irbs/irb26-27.pdf",
-        "publisher": "Internal Revenue Service",
-        "jurisdiction": "United States",
-        "authority_type": "federal-tax-administrative-guidance",
-        "storage_policy": "metadata-only",
-        "published_at": "2026-06-25",
-        "effective_at": null,
-        "status": "discovered",
-        "metadata": {
-          "document_type": "internal-revenue-bulletin",
-          "bulletin_number": "2026-27"
-        },
-        "fingerprint": "fd5f52da1509f3dcf49bf40fe689b4ac0b090c2c8cb2a43b1eaa39824b7924e2"
       }
     },
     {
@@ -664,6 +639,31 @@
           "bulletin_number": "2026-34"
         },
         "fingerprint": "369b1a0e0c04dad4e6ea1e39780fe41990c236932cf46ce0d0a2806bfe80ba3c"
+      }
+    },
+    {
+      "change_type": "new",
+      "item_id": "accounting-irs-internal-revenue-bulletins-82a1404b9c25f6d4",
+      "source_id": "irs-internal-revenue-bulletins",
+      "before": null,
+      "after": {
+        "item_id": "accounting-irs-internal-revenue-bulletins-82a1404b9c25f6d4",
+        "source_id": "irs-internal-revenue-bulletins",
+        "external_id": "IRS-IRB-2026-51",
+        "title": "Internal Revenue Bulletin 2026-51",
+        "official_url": "https://www.irs.gov/pub/irs-irbs/irb26-51.pdf",
+        "publisher": "Internal Revenue Service",
+        "jurisdiction": "United States",
+        "authority_type": "federal-tax-administrative-guidance",
+        "storage_policy": "metadata-only",
+        "published_at": "2026-12-11",
+        "effective_at": null,
+        "status": "discovered",
+        "metadata": {
+          "document_type": "internal-revenue-bulletin",
+          "bulletin_number": "2026-51"
+        },
+        "fingerprint": "178e2ee8919a7222e2b3b5cb480674b78727dadb4bd8c6d63f333fc6d89d163a"
       }
     },
     {
@@ -956,14 +956,14 @@
         "jurisdiction": "United States",
         "authority_type": "federal-tax-administrative-guidance",
         "storage_policy": "metadata-only",
-        "published_at": "2026-12-04",
+        "published_at": "2026-12-09",
         "effective_at": null,
         "status": "discovered",
         "metadata": {
           "document_type": "internal-revenue-bulletin",
           "bulletin_number": "2026-50"
         },
-        "fingerprint": "01ec50730e42878e63d9dcf06bfc6ad89a39a687ac8d2b6a852136370b32fbdd"
+        "fingerprint": "76ba177ea8277be74585eb220beef77125746d8cfae0f82a5861c7c22580c13f"
       }
     },
     {
@@ -6478,25 +6478,6 @@
       "fingerprint": "40891615fa9a82db412903f8ae7e3df4fe1d3b7210337d80f016a79c392b2457"
     },
     {
-      "item_id": "accounting-irs-internal-revenue-bulletins-2b3b91938bf313ac",
-      "source_id": "irs-internal-revenue-bulletins",
-      "external_id": "IRS-IRB-2026-27",
-      "title": "Internal Revenue Bulletin 2026-27",
-      "official_url": "https://www.irs.gov/pub/irs-irbs/irb26-27.pdf",
-      "publisher": "Internal Revenue Service",
-      "jurisdiction": "United States",
-      "authority_type": "federal-tax-administrative-guidance",
-      "storage_policy": "metadata-only",
-      "published_at": "2026-06-25",
-      "effective_at": null,
-      "status": "discovered",
-      "metadata": {
-        "document_type": "internal-revenue-bulletin",
-        "bulletin_number": "2026-27"
-      },
-      "fingerprint": "fd5f52da1509f3dcf49bf40fe689b4ac0b090c2c8cb2a43b1eaa39824b7924e2"
-    },
-    {
       "item_id": "accounting-irs-internal-revenue-bulletins-2f637ea7b079d108",
       "source_id": "irs-internal-revenue-bulletins",
       "external_id": "IRS-IRB-2026-30",
@@ -6647,6 +6628,25 @@
         "bulletin_number": "2026-34"
       },
       "fingerprint": "369b1a0e0c04dad4e6ea1e39780fe41990c236932cf46ce0d0a2806bfe80ba3c"
+    },
+    {
+      "item_id": "accounting-irs-internal-revenue-bulletins-82a1404b9c25f6d4",
+      "source_id": "irs-internal-revenue-bulletins",
+      "external_id": "IRS-IRB-2026-51",
+      "title": "Internal Revenue Bulletin 2026-51",
+      "official_url": "https://www.irs.gov/pub/irs-irbs/irb26-51.pdf",
+      "publisher": "Internal Revenue Service",
+      "jurisdiction": "United States",
+      "authority_type": "federal-tax-administrative-guidance",
+      "storage_policy": "metadata-only",
+      "published_at": "2026-12-11",
+      "effective_at": null,
+      "status": "discovered",
+      "metadata": {
+        "document_type": "internal-revenue-bulletin",
+        "bulletin_number": "2026-51"
+      },
+      "fingerprint": "178e2ee8919a7222e2b3b5cb480674b78727dadb4bd8c6d63f333fc6d89d163a"
     },
     {
       "item_id": "accounting-irs-internal-revenue-bulletins-9aa61bc0ab552fc6",
@@ -6867,14 +6867,14 @@
       "jurisdiction": "United States",
       "authority_type": "federal-tax-administrative-guidance",
       "storage_policy": "metadata-only",
-      "published_at": "2026-12-04",
+      "published_at": "2026-12-09",
       "effective_at": null,
       "status": "discovered",
       "metadata": {
         "document_type": "internal-revenue-bulletin",
         "bulletin_number": "2026-50"
       },
-      "fingerprint": "01ec50730e42878e63d9dcf06bfc6ad89a39a687ac8d2b6a852136370b32fbdd"
+      "fingerprint": "76ba177ea8277be74585eb220beef77125746d8cfae0f82a5861c7c22580c13f"
     },
     {
       "item_id": "accounting-irs-internal-revenue-bulletins-f9bebe4fb36b6c01",
@@ -10776,5 +10776,5 @@
       "fingerprint": "57b359662429a91c1cf3d4e591e82a6fca1b247e0f4318c9efde9d9ee9512ea3"
     }
   ],
-  "candidate_sha256": "d0b9824c37b40ddd210e069e8c2977a6c56f8027e32b07318b16c4cf8d542940"
+  "candidate_sha256": "bc29121e8e437410a0a7157d182f6e85cc815a3c950ace97d585cb37fea718f9"
 }
