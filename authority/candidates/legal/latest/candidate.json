@@ -4,7 +4,7 @@
     "path": "authority/snapshots/legal.json",
     "sha256": null
   },
-  "candidate_sha256": "151e5c4515d3331733734b6a9afc0cd012ae27cc7e390e982b1101542b7dd82f",
+  "candidate_sha256": "8de5baaec0c55f4b607b0f6ed442fb67f87ed0e99089a45d17c1030e1405a2a2",
   "changes": [],
   "counts": {
     "configuration_required": 0,
@@ -18,11 +18,11 @@
     "sources": 0
   },
   "domain": "legal",
-  "generated_at": "2026-12-06T19:21:02.753361+00:00",
+  "generated_at": "2026-12-14T02:30:39.367811+00:00",
   "items": [],
   "notice": "The discovery runner failed before producing a complete candidate. Official sources and qualified review control.",
   "potential_impacts": [],
-  "run_id": "47690837234-1",
+  "run_id": "49198868803-1",
   "schema_version": "1.0",
   "source_results": [
     {
